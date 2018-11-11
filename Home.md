@@ -1,4 +1,4 @@
-Welcome to the WTLMReceiver wiki!
+# Welcome to the WTLMReceiver wiki!
 
 The WTLMReceiver decodes messages received from a TS-FT002 ultrasonic water level sonic. 
 
